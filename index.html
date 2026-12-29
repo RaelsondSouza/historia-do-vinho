@@ -49,11 +49,11 @@ a{color:inherit}
 <style>
 .capa{background:var(--uva);color:#fff;overflow:hidden}
 .capa .meio{max-width:1320px;padding-left:max(5vw,18px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;min-height:min(640px,80vh)}
-.capa .fala{align-self:center;padding:40px 0;position:relative}
+.capa .fala{align-self:center;padding:40px 0;position:relative;z-index:1}
 .capa h1 img{width:100%;max-width:490px}
 .capa .assina{width:62%;max-width:330px;margin:14px 0 22px 26%}
 .capa p{font-size:21px;line-height:1.45;max-width:490px;margin-bottom:22px}
-.capa .cena{width:112%;max-width:none;margin-left:-6%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 94%,transparent)}
+.capa .cena{width:112%;max-width:none;margin-left:-6%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 94%,transparent),linear-gradient(transparent,#000 12%,#000 90%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 94%,transparent),linear-gradient(transparent,#000 12%,#000 90%,transparent);mask-composite:intersect}
 @media(max-width:700px){.capa .meio{grid-template-columns:minmax(0,1fr);padding-right:18px}.capa .fala{padding:32px 0 8px}.capa .cena{width:calc(100% + 60px);margin-left:-30px}}
 </style>
 <section class="capa" id="inicio"><div class="meio">
