@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>História e evolução do vinho</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A história do vinho contada aos poucos, por Reinaldo Selhorst.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Playball&display=swap">
+<style>
+:root{--uva:#1f1516;--folha:#a9c92b;--musgo:#5f7414;--tinta:#241a1c;--branco:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--branco);color:var(--tinta);font:18px/1.6 "Alegreya Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Playball,"Monotype Corsiva",cursive;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px)}
+p{margin:0 0 1em;max-width:66ch}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--folha);outline-offset:3px}
+.faixa{padding:clamp(44px,6vw,88px) max(5vw,18px)}
+.meio{max-width:1180px;margin-inline:auto}
+.botao{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:0 24px 24px 24px;background:var(--folha);color:var(--uva);font-weight:700;text-decoration:none}
+.botao:hover{background:#bcdc3c}
+.assina{height:auto}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.topo{background:var(--uva);color:#fff;padding:12px max(5vw,18px)}
+.topo .meio{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px}
+.marca{display:flex;align-items:center;gap:10px;min-height:44px;font:400 23px/1 Playball,cursive;text-decoration:none}
+.marca svg{width:22px;height:30px}
+.topo nav{display:flex;gap:22px}
+.topo nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+.topo nav a:hover{color:var(--folha)}
+</style>
+<header class="topo"><div class="meio">
+  <a class="marca" href="#inicio">
+    <svg viewBox="0 0 76 109" aria-hidden="true"><path d="M54 0C60 22 75 42 75 70C75 96 63 108 41 108C29 108 21 104 14 100C4 91 0 78 1 68C4 38 55 48 54 0Z" fill="#a5c724"/><path d="M14 100C13 76 21 69 37 70C55 72 71 70 75 56C77 94 63 109 41 109C29 108 21 104 14 100Z" fill="#6b7e18"/></svg>
+    História e evolução do vinho</a>
+  <nav aria-label="Principal"><a href="#inicio">Início</a><a href="#artigos">Artigos</a></nav>
+</div></header>
+
+<main id="home">
+<style>
+.capa{background:var(--uva);color:#fff;overflow:hidden}
+.capa .meio{max-width:1320px;padding-left:max(5vw,18px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;min-height:min(640px,80vh)}
+.capa .fala{align-self:center;padding:40px 0;position:relative}
+.capa h1 img{width:100%;max-width:490px}
+.capa .assina{width:62%;max-width:330px;margin:14px 0 22px 26%}
+.capa p{font-size:21px;line-height:1.45;max-width:490px;margin-bottom:22px}
+.capa .cena{width:112%;max-width:none;margin-left:-6%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 94%,transparent)}
+@media(max-width:700px){.capa .meio{grid-template-columns:minmax(0,1fr);padding-right:18px}.capa .fala{padding:32px 0 8px}.capa .cena{width:calc(100% + 60px);margin-left:-30px}}
+</style>
+<section class="capa" id="inicio"><div class="meio">
+  <div class="fala">
+    <h1><img src="img/titulo.webp" alt="História e evolução do vinho" width="1200" height="450"></h1>
+    <img class="assina" src="img/assinatura.webp" alt="Reinaldo Selhorst" width="1000" height="232">
+    <p>A história do vinho contada aos poucos: as uvas, as regiões e o que torna cada garrafa diferente.</p>
+    <a class="botao" id="novo" href="#teroldego">Ler o último artigo</a>
+  </div>
+  <img class="cena" src="img/taca.jpg" alt="Taça inclinada com vinho tinto em movimento" width="1093" height="1020">
+</div></section>
+
+<style>
+.tema{color:var(--musgo);font-weight:700;margin-bottom:6px}
+.nota{font-size:16px;color:#6a5b5e;margin:8px 0 0}
+.cab{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.setas{display:flex;gap:10px}
+.setas button{width:52px;height:52px;border:0;border-radius:50%;background:var(--uva);color:#fff;cursor:pointer;display:grid;place-items:center}
+.setas button:disabled{background:#ddd6d7;color:#8b7f81;cursor:default}
+.setas svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.trilho{list-style:none;margin:28px 0 0;padding:4px 4px 16px;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:var(--folha) #eee}
+.trilho li{flex:0 0 min(82%,360px);scroll-snap-align:start}
+.trilho li>*{display:block;height:100%;text-decoration:none}
+.foto{height:250px;border-radius:0 80px 0 0;background:var(--uva);overflow:hidden;display:grid;place-items:center}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto svg{height:104px}
+.trilho time,.trilho .dia{display:block;margin:16px 0 4px;font-size:16px;color:#6a5b5e}
+.trilho h3{font-size:31px;margin-bottom:8px}
+.trilho a:hover h3{color:var(--musgo)}
+.trilho p{margin:0;font-size:18px;line-height:1.5}
+</style>
+<section class="faixa" id="artigos"><div class="meio">
+  <div class="cab"><h2>Artigos</h2>
+    <div class="setas">
+      <button type="button" id="ante" aria-label="Artigos mais novos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" id="prox" aria-label="Artigos mais antigos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div></div>
+  <ul class="trilho" id="trilho" tabindex="0" aria-label="Artigos, do mais novo ao mais antigo">
+    <li><a href="#teroldego"><span class="foto"><img src="img/uvas.jpg" alt=""></span><time datetime="2026-12-29">29 de dezembro de 2026</time><h3>Uva Teroldego</h3><p>Uma uva italiana de cor intensa que saiu das montanhas do Trento e encontrou casa nova no Sul do Brasil.</p></a></li>
+  </ul>
+  <p class="nota" id="avisoex" hidden>Os cartões marcados como exemplo só mostram o carrossel. Eles somem quando o primeiro artigo for publicado pelo painel.</p>
+</div></section>
+
+<style>
+.proposito{background:var(--folha);color:var(--uva)}
+.proposito .meio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px clamp(24px,5vw,72px);align-items:center}
+.proposito img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:0 110px 0 0}
+.proposito p{font-size:21px}.proposito p:last-child{margin:0}
+@media(max-width:700px){.proposito .meio{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="faixa proposito" aria-label="Sobre este site"><div class="meio">
+  <img src="img/vinhedo.jpg" alt="Vinhedo com cachos amadurecendo ao pôr do sol" width="1023" height="680">
+  <div><p>Este é um espaço para quem gosta de vinho e tem curiosidade de saber o que existe por trás de cada taça: de onde vem a uva, como ela chegou até aqui e que sabores costuma trazer.</p>
+  <p>Os artigos são escritos por Reinaldo Selhorst, por gosto pelo assunto, em linguagem simples. Não é preciso entender de vinho para acompanhar.</p></div>
+</div></section>
+
+</main>
+
+<main id="post" hidden>
+<style>
+.abre{background:var(--uva);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.abre div{padding:clamp(28px,5vw,72px) clamp(20px,4vw,64px) clamp(28px,5vw,72px) max(5vw,18px,calc((100vw - 1180px)/2));align-self:center}
+.abre h1{font-size:clamp(44px,6.4vw,80px);margin-bottom:18px}
+.abre .tema{color:var(--folha)}
+.abre p{font-size:20px}
+.abre img{width:100%;height:100%;max-height:600px;object-fit:cover;border-radius:0 0 0 min(20vw,200px)}
+.texto{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);gap:clamp(28px,5vw,80px);align-items:start}
+.texto p{font-size:20px}
+.texto h2{margin:44px 0 14px}.texto h2:first-child{margin-top:0}
+.texto figure{margin:36px 0 0}.texto figure img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 30%;border-radius:0 90px 0 0}
+.texto figcaption{font-size:15px;color:#6a5b5e;margin-top:8px}
+.ficha{background:#f0f5d8;padding:26px 26px 14px;border-radius:0 48px 0 0}
+.ficha h2{font-size:30px;margin:0 0 10px}
+.ficha dl{margin:0}.ficha dt{font-weight:700;color:var(--musgo);font-size:16px}.ficha dd{margin:0 0 12px;line-height:1.4}
+.volta{display:inline-flex;align-items:center;min-height:44px;margin-top:28px;font-weight:700}
+@media(max-width:760px){.texto{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.abre{grid-template-columns:minmax(0,1fr)}.abre img{order:-1;height:42vh;border-radius:0 0 0 100px}}
+</style>
+<article>
+  <header class="abre">
+    <div><p class="tema">Uvas, 29 de dezembro de 2026</p><h1 id="titulo" tabindex="-1" style="outline:0">Uva Teroldego</h1>
+    <p>Uma uva italiana de cor intensa que saiu das montanhas do Trento e encontrou casa nova no Sul do Brasil.</p></div>
+    <img src="img/uvas.jpg" alt="Cachos de uva escura em uma videira antiga" width="909" height="680">
+  </header>
+  <div class="faixa"><div class="meio texto">
+    <div>
+      <p>Pouca gente conhece a Teroldego pelo nome, mas quem prova costuma lembrar: o vinho é escuro, cheio de fruta e tem um lado rústico. Nos últimos anos, vinícolas gaúchas e catarinenses passaram a apostar nela, e a planta respondeu bem ao clima da região.</p>
+      <h2>De onde ela vem</h2>
+      <p>A história começa no Trento, no nordeste da Itália, onde a uva já era conhecida no fim da Idade Média. É a mesma terra de onde partiram muitas das famílias que trouxeram a tradição do vinho para o Sul do Brasil.</p>
+      <p>Uma das explicações para o nome é a de um antigo lugar de vinhedos ao norte da cidade de Trento.</p>
+      <h2>Como reconhecer a uva</h2>
+      <p>O cacho é comprido, mais largo em cima e estreito na ponta. As uvas são redondas, de casca grossa e de um azul tão escuro que parece preto. No campo, a videira cresce com força e pede poda atenta.</p>
+      <figure><img src="img/cacho.jpg" alt="Cachos de uva escura no vinhedo" width="909" height="680"><figcaption>Fotos ilustrativas: John Cameron e Sophie Backes, Unsplash.</figcaption></figure>
+      <h2>O que esperar na taça</h2>
+      <p>A cor é um rubi fechado, que varia com o jeito de cada produtor trabalhar. No nariz, quando o vinho é jovem, aparecem cereja, mirtilo e violeta. Com alguns anos de garrafa, surgem café, alcaçuz e couro.</p>
+      <p>Na boca é seco e encorpado. A acidez dá frescor, os taninos se fazem notar e o final pode deixar um amargor leve, que lembra amêndoa.</p>
+      <a class="volta" href="#artigos">Voltar aos artigos</a>
+    </div>
+    <aside class="ficha"><h2>Ficha da uva</h2><dl>
+      <dt>Origem</dt><dd>Trento, Itália</dd>
+      <dt>Conhecida desde</dt><dd>O fim da Idade Média</dd>
+      <dt>No Brasil</dt><dd>Rio Grande do Sul e Santa Catarina</dd>
+      <dt>Cor do vinho</dt><dd>Rubi concentrado</dd>
+      <dt>Aromas</dt><dd>Cereja, mirtilo e violeta</dd>
+      <dt>Com o tempo</dt><dd>Café, alcaçuz e couro</dd>
+      <dt>Na boca</dt><dd>Seco, encorpado, boa acidez e taninos presentes</dd>
+    </dl></aside>
+  </div></div>
+</article>
+</main>
+
+<main id="din" hidden>
+<style>
+#dcab{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#dcab.sem{grid-template-columns:minmax(0,1fr)}
+#dtexto{max-width:760px}#dtexto p{font-size:20px;overflow-wrap:anywhere}#dtexto h2{margin:40px 0 12px;font-size:clamp(28px,3.6vw,38px)}
+@media(max-width:640px){#dcab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article><header class="abre" id="dcab"><div><p class="tema" id="dtema"></p><h1 id="dtitulo" tabindex="-1" style="outline:0;overflow-wrap:anywhere"></h1></div><img id="dfoto" alt=""></header>
+<div class="faixa"><div class="meio"><div id="dtexto"></div><a class="volta" id="dvolta" href="#artigos">Voltar aos artigos</a></div></div></article>
+</main>
+
+<main id="painel" hidden>
+<style>
+#painel{background:#f0f5d8;min-height:70vh;font-size:20px}
+#painel .meio{max-width:760px}
+#painel h1{font-size:clamp(38px,6vw,52px);margin-bottom:10px;outline:0}
+#painel h2{font-size:32px;margin:44px 0 10px}
+.grande{width:100%;min-height:68px;border:0;border-radius:0 34px 34px 34px;background:var(--uva);color:#fff;font:700 23px/1.2 "Alegreya Sans",sans-serif;cursor:pointer;padding:12px 24px;margin-top:14px}
+.grande.claro{background:#fff;color:var(--uva);box-shadow:inset 0 0 0 2px var(--uva)}
+.grande.verm{background:#a3172f}
+.grande:disabled{opacity:.55;cursor:default}
+.lista{list-style:none;margin:0;padding:0}
+.lista li{background:#fff;padding:18px 20px;margin-top:12px;border-radius:0 28px 0 0}
+.lista strong{display:block;font-size:23px;line-height:1.25;overflow-wrap:anywhere}
+.lista div{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.lista button,.lista a{min-height:52px;padding:0 22px;display:inline-flex;align-items:center;border:2px solid var(--uva);border-radius:26px;background:#fff;color:var(--uva);font:700 19px "Alegreya Sans",sans-serif;text-decoration:none;cursor:pointer}
+.campo{margin-top:30px;border:0;padding:0}
+.campo label.t,.campo .t{display:block;font-weight:700;font-size:24px;margin-bottom:4px;padding:0}
+.campo small{display:block;font-size:18px;margin-bottom:10px;color:#4b3d40}
+.campo input[type=text],.campo textarea{width:100%;border:2px solid var(--uva);border-radius:10px;background:#fff;color:var(--tinta);font:21px/1.5 "Alegreya Sans",sans-serif;padding:14px 16px}
+.campo textarea{min-height:340px;resize:vertical}
+.temas{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.temas label{position:relative;cursor:pointer}
+.temas input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.temas span{display:flex;align-items:center;min-height:52px;padding:0 22px;border:2px solid var(--uva);border-radius:26px;background:#fff;font-weight:500}
+.temas input:checked+span{background:var(--uva);color:#fff}
+.temas input:focus-visible+span,#arq:focus-visible+label{outline:4px solid var(--musgo);outline-offset:3px}
+#arq{position:absolute;opacity:0;width:1px;height:1px}
+#painel label.grande{display:flex;align-items:center;justify-content:center;margin-top:0}
+#previa{width:100%;max-height:360px;object-fit:cover;border-radius:0 60px 0 0;margin-bottom:12px}
+#msg{font-weight:700;margin:18px 0 0}
+#msg.erro{background:#fff;border:2px solid #a3172f;color:#8a1026;padding:14px 18px;border-radius:10px}
+</style>
+<div class="faixa"><div class="meio">
+  <p style="background:#fff;padding:14px 18px;border-radius:0 24px 0 0;margin:0 0 28px"><strong>Versão de teste.</strong> Pode escrever, publicar e apagar à vontade. O que você fizer aqui aparece só neste aparelho.</p>
+  <section id="t-espera"><h1>Área do autor</h1><p id="espera">Abrindo o painel…</p></section>
+
+  <section id="t-inicio" hidden><h1 tabindex="-1">Olá, Reinaldo</h1>
+    <p id="ola">O que você quer fazer hoje?</p>
+    <button class="grande" type="button" id="b-novo">Escrever um artigo novo</button>
+    <h2>Seus artigos</h2><p class="nota" id="vazio" style="font-size:19px">Você ainda não publicou nenhum artigo por aqui.</p>
+    <ul class="lista" id="lista"></ul></section>
+
+  <section id="t-form" hidden><h1 tabindex="-1" id="f-h">Artigo novo</h1><p>Preencha, confira e toque em Publicar.</p>
+    <form id="f" novalidate>
+      <div class="campo"><label class="t" for="f-titulo">Título</label><small>Exemplo: Uva Teroldego</small><input type="text" id="f-titulo" maxlength="120" autocomplete="off"></div>
+      <fieldset class="campo"><legend class="t">Assunto</legend><div class="temas" id="temas"></div></fieldset>
+      <div class="campo"><span class="t">Foto</span><small>Se não tiver foto, pode deixar sem.</small>
+        <img id="previa" alt="Foto escolhida" hidden>
+        <input type="file" id="arq" accept="image/*"><label class="grande claro" for="arq" id="l-arq">Escolher uma foto</label>
+        <button class="grande claro" type="button" id="b-semfoto" hidden>Tirar a foto</button></div>
+      <div class="campo"><label class="t" for="f-texto">Texto</label><small>Deixe uma linha em branco entre os parágrafos. Uma linha curta sozinha vira um subtítulo.</small><textarea id="f-texto" maxlength="60000"></textarea></div>
+      <p id="msg" role="status" aria-live="polite"></p>
+      <button class="grande" type="submit" id="b-pub">Publicar</button>
+      <button class="grande claro" type="button" id="b-ver">Ver como vai ficar</button>
+      <button class="grande claro" type="button" id="b-sair">Voltar sem publicar</button>
+    </form></section>
+
+  <section id="t-ok" hidden><h1 tabindex="-1">Pronto, foi publicado</h1><p>O artigo já aparece em primeiro lugar no site, na ordem da data.</p>
+    <a class="grande" id="ok-ver" style="display:flex;align-items:center;justify-content:center;text-decoration:none">Ver o artigo no site</a>
+    <button class="grande claro" type="button" id="ok-volta">Voltar ao painel</button></section>
+
+  <section id="t-apagar" hidden><h1 tabindex="-1">Apagar este artigo?</h1><p><strong id="ap-nome"></strong></p><p>Depois de apagado, não dá para recuperar.</p>
+    <button class="grande" type="button" id="ap-nao">Não, quero manter</button>
+    <button class="grande verm" type="button" id="ap-sim">Sim, apagar</button><p id="ap-msg" role="status"></p></section>
+</div></div>
+</main>
+
+<style>
+.pe{background:var(--uva);color:#fff;padding:10px max(5vw,18px);text-align:center}
+.pe a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;font-size:18px;text-decoration:none}
+.pe a:hover{color:var(--folha)}
+.pe svg{width:20px;height:20px;fill:none;stroke:var(--folha);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<footer class="pe" id="pe"><a href="#painel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M13.5 6.5l4 4"/></svg>Área do autor</a></footer>
+
+<script>
+{
+  const $ = (id) => document.getElementById(id);
+  const TEMAS = ['Uvas', 'Regiões', 'Harmonização', 'Histórias'];
+  const FIXO = { id: 'teroldego', fixo: true, titulo: 'Uva Teroldego', data: '2026-12-29', img: 'img/uvas.jpg',
+    resumo: 'Uma uva italiana de cor intensa que saiu das montanhas do Trento e encontrou casa nova no Sul do Brasil.' };
+  const EXEMPLOS = [
+    { titulo: 'O que é terroir?', data: '2026-12-22', resumo: 'Solo, clima e gente: por que a mesma uva muda de um lugar para outro.' },
+    { titulo: 'Do Trento ao Sul do Brasil', data: '2026-12-15', resumo: 'As uvas que fazem parte da história da imigração italiana.' },
+    { titulo: 'Como ler um rótulo', data: '2026-12-08', resumo: 'Safra, região e uva: o que cada informação diz sobre a garrafa.' },
+  ];
+  const GOTA = '<svg viewBox="0 0 76 109" aria-hidden="true"><path d="M54 0C60 22 75 42 75 70C75 96 63 108 41 108C29 108 21 104 14 100C4 91 0 78 1 68C4 38 55 48 54 0Z" fill="#a5c724"/><path d="M14 100C13 76 21 69 37 70C55 72 71 70 75 56C77 94 63 109 41 109C29 108 21 104 14 100Z" fill="#6b7e18"/></svg>';
+  const el = (t, txt, cls) => { const e = document.createElement(t); if (txt != null) e.textContent = txt; if (cls) e.className = cls; return e; };
+  const str = (v) => (typeof v === 'string' ? v : '');
+  const dia = (d) => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(str(d)); return m ? new Date(+m[1], m[2] - 1, +m[3]).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }) : ''; };
+  const hoje = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  const foto = (id) => { try { return (str(id) && localStorage.getItem('teste-foto-' + id)) || ''; } catch { return ''; } };
+
+  /* Modo de teste: tudo fica guardado só neste navegador. */
+  const TESTE = (() => {
+    const K = 'teste-artigos', ler = () => { try { return JSON.parse(localStorage.getItem(K)) || {}; } catch { return {}; } };
+    const ouvintes = [], foto = (q) => ({ docs: Object.entries(q).map(([id, d]) => ({ id, data: () => d })), metadata: { fromCache: false } });
+    const grava = (q) => { localStorage.setItem(K, JSON.stringify(q)); ouvintes.forEach((f) => f(foto(q))); };
+    const db = {
+      doc: (p) => { const id = p.split('/')[1]; return {
+        set: async (d) => { const q = ler(); q[id] = d; grava(q); },
+        delete: async () => { const q = ler(); delete q[id]; grava(q); } }; },
+      collection: () => ({ onSnapshot: (f) => { ouvintes.push(f); f(foto(ler())); } }),
+    };
+    const assets = {
+      upload: (b) => new Promise((ok, erro) => { const l = new FileReader(); l.onerror = erro; l.onload = () => { try { const id = 'f' + Date.now().toString(36); localStorage.setItem('teste-foto-' + id, l.result); ok({ id }); } catch (e) { erro(e); } }; l.readAsDataURL(b); }),
+      delete: async (id) => localStorage.removeItem('teste-foto-' + id),
+    };
+    return { use: async (n) => ({ db, assets, user: { canEdit: async () => true } })[n] };
+  })();
+
+  let posts = [], carregou = false, falhou = false, db = null, assets = null, podeEditar = null;
+  let tela = 'espera', editando = null, apagando = null, blob = null, urlBlob = '', fotoAtual = null, vendoPrevia = false, ocupado = false;
+
+  /* ---------- carrossel ---------- */
+  const trilho = $('trilho');
+  const passo = (n) => { const li = trilho.children; if (li.length > 1) trilho.scrollBy({ left: n * (li[1].offsetLeft - li[0].offsetLeft), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
+  const setas = () => { $('ante').disabled = trilho.scrollLeft < 8; $('prox').disabled = trilho.scrollLeft + trilho.clientWidth > trilho.scrollWidth - 8; };
+  $('ante').onclick = () => passo(-1);
+  $('prox').onclick = () => passo(1);
+  trilho.addEventListener('scroll', setas, { passive: true });
+  trilho.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); passo(e.key === 'ArrowRight' ? 1 : -1); } });
+  const roTrilho = new ResizeObserver(setas); roTrilho.observe(trilho);
+
+  const blocos = (t) => str(t).replace(/\r/g, '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+  const ehSub = (p) => p.length <= 60 && !p.includes('\n') && !/[.!?:;,…]$/.test(p);
+  const resumo = (t) => { const p = blocos(t).find((x) => !ehSub(x)) || ''; return p.length > 130 ? p.slice(0, 130).replace(/\s+\S*$/, '') + '…' : p; };
+  const ordem = (a, b) => (a.data < b.data ? 1 : a.data > b.data ? -1 : a.criado < b.criado ? 1 : -1);
+  const desenhaTrilho = () => {
+    const itens = [...posts, { ...FIXO, criado: '' }].sort(ordem), exemplos = posts.length ? [] : EXEMPLOS;
+    const cartao = (p, ex) => {
+      const li = el('li'), a = el(ex ? 'div' : 'a'), f = el('span', null, 'foto');
+      if (!ex) a.href = p.fixo ? '#teroldego' : '#p-' + p.id;
+      const src = p.fixo ? p.img : foto(p.foto);
+      if (src) { const i = el('img'); i.alt = ''; i.src = src; f.append(i); } else f.innerHTML = GOTA;
+      const t = el('time', dia(p.data) + (ex ? ' (exemplo)' : '')); t.dateTime = p.data;
+      a.append(f, t, el('h3', p.titulo), el('p', p.resumo || resumo(p.texto)));
+      li.append(a); return li;
+    };
+    trilho.replaceChildren(...itens.map((p) => cartao(p)), ...exemplos.map((p) => cartao(p, true)));
+    $('avisoex').hidden = !exemplos.length;
+    $('novo').href = itens[0].fixo ? '#teroldego' : '#p-' + itens[0].id;
+    setas();
+  };
+
+  /* ---------- artigo publicado ---------- */
+  const mostraArtigo = (p, src, previa) => {
+    $('dtema').textContent = [p.tema, dia(p.data)].filter(Boolean).join(', ');
+    $('dtitulo').textContent = p.titulo || 'Sem título';
+    $('dfoto').hidden = !src; if (src) $('dfoto').src = src; else $('dfoto').removeAttribute('src');
+    $('dcab').classList.toggle('sem', !src);
+    $('dtexto').replaceChildren(...blocos(p.texto).map((b) => {
+      if (ehSub(b)) return el('h2', b);
+      const q = el('p', b); q.style.whiteSpace = 'pre-line'; return q;
+    }));
+    $('dvolta').textContent = previa ? 'Voltar para o painel e publicar' : 'Voltar aos artigos';
+    $('dvolta').href = previa ? '#painel' : '#artigos';
+  };
+
+  /* ---------- navegação ---------- */
+  const rota = (inicial) => {
+    $('pe').hidden = /^#(painel|previa)$/.test(location.hash);
+    const h = location.hash.slice(1), din = h.startsWith('p-') || h === 'previa';
+    const v = h === 'teroldego' ? 'post' : din ? 'din' : h === 'painel' ? 'painel' : 'home';
+    for (const m of ['home', 'post', 'din', 'painel']) $(m).hidden = m !== v;
+    vendoPrevia = h === 'previa';
+    if (h === 'previa') mostraArtigo({ ...lerForm(), data: editando ? editando.data : hoje() }, urlBlob || foto(fotoAtual), true);
+    else if (din) {
+      const p = posts.find((x) => 'p-' + x.id === h);
+      if (p) mostraArtigo(p, foto(p.foto));
+      else mostraArtigo({ titulo: carregou || falhou ? 'Artigo não encontrado' : 'Carregando…', texto: '' }, '');
+    }
+    if (v === 'home') {
+      setas();
+      if (h === 'artigos') $(h).scrollIntoView();
+      else if (h) scrollTo({ top: 0, behavior: 'instant' });
+    } else {
+      scrollTo({ top: 0, behavior: 'instant' });
+      const foco = v === 'post' ? $('titulo') : v === 'din' ? $('dtitulo') : null;
+      if (foco && !inicial) foco.focus({ preventScroll: true });
+    }
+  };
+  addEventListener('hashchange', () => rota(false));
+
+  /* ---------- painel ---------- */
+  const abre = (t) => {
+    tela = t;
+    for (const x of ['espera', 'inicio', 'form', 'ok', 'apagar']) $('t-' + x).hidden = x !== t;
+    if (!$('painel').hidden) { scrollTo({ top: 0, behavior: 'instant' }); $('t-' + t).querySelector('h1').focus({ preventScroll: true }); }
+  };
+  $('temas').append(...TEMAS.map((t, i) => {
+    const l = el('label'), r = el('input'); r.type = 'radio'; r.name = 'tema'; r.value = t; r.id = 'tema-' + i; r.checked = !i;
+    l.append(r, el('span', t)); return l;
+  }));
+  const lerForm = () => ({ titulo: $('f-titulo').value.trim(), texto: $('f-texto').value.trim(), tema: document.querySelector('[name=tema]:checked')?.value || TEMAS[0] });
+  const CHAVE = 'vinho-rascunho';
+  const rascunho = () => ({ ...lerForm(), texto: $('f-texto').value, id: editando ? editando.id : null });
+  const guarda = () => { try { localStorage.setItem(CHAVE, JSON.stringify(rascunho())); } catch {} };
+  const limpa = () => { try { localStorage.removeItem(CHAVE); } catch {} };
+  const pegaRasc = () => { try { return JSON.parse(localStorage.getItem(CHAVE)); } catch { return null; } };
+  const aviso = (t, erro) => { $('msg').textContent = t; $('msg').className = erro ? 'erro' : ''; if (erro) $('msg').scrollIntoView({ block: 'center' }); };
+  const verFoto = () => {
+    const src = urlBlob || foto(fotoAtual);
+    $('previa').hidden = !src; if (src) $('previa').src = src;
+    $('b-semfoto').hidden = !src; $('l-arq').textContent = src ? 'Trocar a foto' : 'Escolher uma foto';
+  };
+  const soltaBlob = () => { if (urlBlob) URL.revokeObjectURL(urlBlob); urlBlob = ''; blob = null; };
+  const preenche = (p, dono) => {
+    editando = dono; soltaBlob(); fotoAtual = dono ? dono.foto || null : null;
+    $('f-titulo').value = str(p.titulo); $('f-texto').value = str(p.texto);
+    document.querySelectorAll('[name=tema]').forEach((r, i) => { r.checked = TEMAS.includes(p.tema) ? r.value === p.tema : !i; });
+    $('f-h').textContent = dono ? 'Editar artigo' : 'Artigo novo';
+    $('b-pub').textContent = dono ? 'Salvar mudanças' : 'Publicar';
+    $('arq').value = ''; aviso(''); verFoto(); abre('form');
+  };
+  const desenhaLista = () => {
+    $('vazio').hidden = posts.length > 0;
+    $('lista').replaceChildren(...posts.map((p) => {
+      const li = el('li'), d = el('div'), v = el('a', 'Ver'), e = el('button', 'Editar'), x = el('button', 'Apagar');
+      v.href = '#p-' + p.id; e.type = x.type = 'button';
+      e.onclick = () => preenche(p, p);
+      x.onclick = () => { apagando = p; $('ap-nome').textContent = p.titulo; $('ap-msg').textContent = ''; abre('apagar'); };
+      d.append(v, e, x); li.append(el('strong', p.titulo), el('span', dia(p.data)), d); return li;
+    }));
+  };
+  const inicio = () => {
+    const r = pegaRasc(), tem = r && (str(r.titulo).trim() || str(r.texto).trim());
+    $('ola').textContent = tem ? 'Você tem um artigo começado. Quer continuar?' : 'O que você quer fazer hoje?';
+    $('b-novo').textContent = tem ? 'Continuar o artigo começado' : 'Escrever um artigo novo';
+    abre('inicio');
+  };
+  $('b-novo').onclick = () => { const r = pegaRasc() || {}; preenche(r, r.id ? posts.find((p) => p.id === r.id) || null : null); };
+  $('f').addEventListener('input', guarda);
+  $('b-ver').onclick = () => { location.hash = 'previa'; };
+  $('b-sair').onclick = () => { inicio(); };
+  $('ok-volta').onclick = $('ap-nao').onclick = () => inicio();
+  $('b-semfoto').onclick = () => { soltaBlob(); fotoAtual = null; $('arq').value = ''; verFoto(); };
+  $('arq').onchange = async () => {
+    const f = $('arq').files[0]; if (!f) return;
+    aviso('Preparando a foto…');
+    const u = URL.createObjectURL(f);
+    try {
+      const i = new Image(); i.src = u; await i.decode();
+      const k = Math.min(1, 1000 / Math.max(i.naturalWidth, i.naturalHeight)), c = document.createElement('canvas');
+      c.width = Math.round(i.naturalWidth * k); c.height = Math.round(i.naturalHeight * k);
+      const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(i, 0, 0, c.width, c.height);
+      const b = await new Promise((ok) => c.toBlob(ok, 'image/jpeg', 0.86));
+      if (!b) throw 0;
+      soltaBlob(); blob = b; urlBlob = URL.createObjectURL(b); verFoto(); aviso('');
+    } catch { aviso('Não consegui abrir essa foto. Tente escolher outra.', true); }
+    URL.revokeObjectURL(u);
+  };
+  $('f').onsubmit = async (ev) => {
+    ev.preventDefault(); if (ocupado) return;
+    const d = lerForm();
+    if (!d.titulo) { aviso('Falta escrever o título.', true); $('f-titulo').focus(); return; }
+    if (!d.texto) { aviso('Falta escrever o texto.', true); $('f-texto').focus(); return; }
+    ocupado = true; $('b-pub').disabled = true;
+    const velha = editando ? editando.foto : null, agora = new Date();
+    let nova = fotoAtual;
+    try {
+      if (blob) {
+        if (!assets) throw { foto: true };
+        aviso('Enviando a foto…');
+        try { nova = (await assets.upload(blob, { type: 'image/jpeg' })).id; } catch { throw { foto: true }; }
+        fotoAtual = nova; soltaBlob(); verFoto();
+      }
+      aviso('Publicando…');
+      const id = editando ? editando.id : 'a' + agora.getTime().toString(36);
+      await db.doc('posts/' + id).set({ ...d, foto: nova || null, data: editando ? editando.data : hoje(), criado: editando ? editando.criado : agora.toISOString() });
+      if (velha && velha !== nova && assets) assets.delete(velha).catch(() => {});
+      limpa(); $('ok-ver').href = '#p-' + id; editando = null; aviso(''); abre('ok');
+    } catch (e) {
+      aviso(e && e.foto ? 'A foto não foi enviada. Tente de novo ou publique sem a foto. O seu texto está guardado.' : 'Não consegui publicar agora. Confira a internet e toque em Publicar de novo. O seu texto está guardado.', true);
+    }
+    ocupado = false; $('b-pub').disabled = false;
+  };
+  $('ap-sim').onclick = async () => {
+    if (!apagando || ocupado) return; ocupado = true; $('ap-msg').textContent = 'Apagando…';
+    try {
+      await db.doc('posts/' + apagando.id).delete();
+      if (apagando.foto && assets) assets.delete(apagando.foto).catch(() => {});
+      if (pegaRasc()?.id === apagando.id) limpa();
+      apagando = null; inicio();
+    } catch { $('ap-msg').textContent = 'Não consegui apagar agora. Tente de novo daqui a pouco.'; }
+    ocupado = false;
+  };
+
+  /* ---------- dados ---------- */
+  const liberaPainel = () => {
+    if (tela !== 'espera') return;
+    if (podeEditar === false) $('espera').textContent = 'Este espaço é só para o autor do site. Entre com a conta do autor para escrever.';
+    else if (falhou) $('espera').textContent = 'Não consegui abrir o painel agora. Confira a internet e abra a página de novo, com a conta do autor.';
+    else if (carregou && podeEditar) {
+      if (hot && hot.form) { preenche(hot.form, hot.form.id ? posts.find((p) => p.id === hot.form.id) || null : null); hot = null; } else inicio();
+    }
+  };
+  let hot = null;
+  const liga = async () => {
+    const use = TESTE.use;
+    const relogio = setTimeout(() => { falhou = true; liberaPainel(); if (location.hash.startsWith('#p-')) rota(true); }, 10000);
+    use('user').then(async (u) => { podeEditar = (await u?.canEdit()) ?? false; liberaPainel(); }).catch(() => {});
+    use('assets').then((a) => { assets = a; }).catch(() => {});
+    db = await use('db').catch(() => null);
+    if (!db) { clearTimeout(relogio); falhou = true; liberaPainel(); rota(true); return; }
+    db.collection('posts').onSnapshot((q) => {
+      posts = q.docs.map((s) => { const d = s.data() || {}; return { id: s.id, titulo: str(d.titulo), tema: str(d.tema), texto: str(d.texto), data: str(d.data), criado: str(d.criado), foto: str(d.foto) || null }; }).sort(ordem);
+      if (!q.metadata.fromCache) { carregou = true; falhou = false; clearTimeout(relogio); }
+      desenhaTrilho(); desenhaLista(); liberaPainel();
+      if (location.hash.startsWith('#p-')) { const y = scrollY; rota(true); scrollTo({ top: y, behavior: 'instant' }); }
+    }, () => { clearTimeout(relogio); falhou = true; liberaPainel(); if (location.hash.startsWith('#p-')) rota(true); });
+  };
+  const comeca = (d) => { hot = d && d.form ? d : null; if (location.hash === '#previa') location.hash = 'painel'; desenhaTrilho(); rota(true); liga(); };
+  comeca({});
+}
+</script>
+</body>
+</html>
