@@ -30,6 +30,15 @@ a{color:inherit}
 <body>
 
 <style>
+.autor{background:#6e1a2c;color:#fff;padding:0 max(5vw,18px)}
+.autor .meio{display:flex;justify-content:flex-end}
+.autor a{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 4px;font-size:16px;text-decoration:none}
+.autor a:hover{text-decoration:underline;text-underline-offset:3px}
+.autor svg{width:16px;height:16px;fill:currentColor}
+@media(max-width:640px){.autor a{min-height:44px}}
+</style>
+<div class="autor" id="autor"><div class="meio"><a href="#painel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="5"/><path d="M2 23c0-6 4-9 10-9s10 3 10 9z"/></svg>Área do autor</a></div></div>
+<style>
 .topo{background:var(--uva);color:#fff;padding:12px max(5vw,18px)}
 .topo .meio{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px}
 .marca{display:flex;align-items:center;gap:10px;min-height:44px;font:400 23px/1 Playball,cursive;text-decoration:none}
@@ -243,12 +252,11 @@ a{color:inherit}
 </main>
 
 <style>
-.pe{background:var(--uva);color:#fff;padding:10px max(5vw,18px);text-align:center}
-.pe a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;font-size:18px;text-decoration:none}
-.pe a:hover{color:var(--folha)}
-.pe svg{width:20px;height:20px;fill:none;stroke:var(--folha);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pe{background:var(--uva);color:#fff;padding:26px max(5vw,18px);font-size:16px}
+.pe .meio{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px}
+.pe p{margin:0}
 </style>
-<footer class="pe" id="pe"><a href="#painel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M13.5 6.5l4 4"/></svg>Área do autor</a></footer>
+<footer class="pe"><div class="meio"><p>© 2026 Reinaldo Selhorst</p><p>Conteúdo para maiores de 18 anos. Beba com moderação.</p></div></footer>
 
 <script>
 {
@@ -336,7 +344,7 @@ a{color:inherit}
 
   /* ---------- navegação ---------- */
   const rota = (inicial) => {
-    $('pe').hidden = /^#(painel|previa)$/.test(location.hash);
+    $('autor').hidden = /^#(painel|previa)$/.test(location.hash);
     const h = location.hash.slice(1), din = h.startsWith('p-') || h === 'previa';
     const v = h === 'teroldego' ? 'post' : din ? 'din' : h === 'painel' ? 'painel' : 'home';
     for (const m of ['home', 'post', 'din', 'painel']) $(m).hidden = m !== v;

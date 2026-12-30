@@ -3,7 +3,7 @@
 Prévia do site de Reinaldo Selhorst, para aprovação do visual.
 
 - Página única em HTML, CSS e JavaScript, sem etapa de build.
-- O painel ("Área do autor", no rodapé) está em modo de teste: os artigos ficam guardados só no navegador de quem publica.
+- O painel ("Área do autor", no topo) está em modo de teste: os artigos ficam guardados só no navegador de quem publica.
 - A versão definitiva precisa de login e de um servidor para guardar os artigos.
 
 ## Fotos
