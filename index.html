@@ -51,7 +51,7 @@ a{color:inherit}
   <a class="marca" href="#inicio">
     <svg viewBox="0 0 76 109" aria-hidden="true"><path d="M54 0C60 22 75 42 75 70C75 96 63 108 41 108C29 108 21 104 14 100C4 91 0 78 1 68C4 38 55 48 54 0Z" fill="#a5c724"/><path d="M14 100C13 76 21 69 37 70C55 72 71 70 75 56C77 94 63 109 41 109C29 108 21 104 14 100Z" fill="#6b7e18"/></svg>
     História e evolução do vinho</a>
-  <nav aria-label="Principal"><a href="#inicio">Início</a><a href="#artigos">Artigos</a></nav>
+  <nav aria-label="Principal"><a href="#inicio">Início</a><a href="#artigos">Artigos</a><a href="#sobre">Sobre</a></nav>
 </div></header>
 
 <main id="home">
@@ -113,7 +113,7 @@ a{color:inherit}
 .proposito p{font-size:21px}.proposito p:last-child{margin:0}
 @media(max-width:700px){.proposito .meio{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="faixa proposito" aria-label="Sobre este site"><div class="meio">
+<section class="faixa proposito" id="sobre" aria-label="Sobre este site"><div class="meio">
   <img src="img/vinhedo.jpg" alt="Vinhedo com cachos amadurecendo ao pôr do sol" width="1023" height="680">
   <div><p>Este é um espaço para quem gosta de vinho e tem curiosidade de saber o que existe por trás de cada taça: de onde vem a uva, como ela chegou até aqui e que sabores costuma trazer.</p>
   <p>Os artigos são escritos por Reinaldo Selhorst, por gosto pelo assunto, em linguagem simples. Não é preciso entender de vinho para acompanhar.</p></div>
@@ -256,7 +256,7 @@ a{color:inherit}
 .pe .meio{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px}
 .pe p{margin:0}
 </style>
-<footer class="pe"><div class="meio"><p>© 2026 Reinaldo Selhorst</p><p>Conteúdo para maiores de 18 anos. Beba com moderação.</p></div></footer>
+<footer class="pe"><div class="meio"><p>© 2026 Reinaldo Selhorst</p><p>Curiosidades sobre o mundo do vinho.</p></div></footer>
 
 <script>
 {
@@ -357,7 +357,7 @@ a{color:inherit}
     }
     if (v === 'home') {
       setas();
-      if (h === 'artigos') $(h).scrollIntoView();
+      if (h === 'artigos' || h === 'sobre') $(h).scrollIntoView();
       else if (h) scrollTo({ top: 0, behavior: 'instant' });
     } else {
       scrollTo({ top: 0, behavior: 'instant' });
