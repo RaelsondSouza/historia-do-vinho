@@ -5,22 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>História e evolução do vinho</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="A história do vinho contada aos poucos, por Reinaldo Selhorst.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Playball&display=swap">
+<meta name="description" content="Uma jornada pelos caminhos do vinho, da antiguidade aos dias de hoje, por Reinaldo Selhorst.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
 <style>
-:root{--uva:#1f1516;--folha:#a9c92b;--musgo:#5f7414;--tinta:#241a1c;--branco:#fff}
+:root{--uva:#6b0a30;--folha:#abcb27;--musgo:#8a2138;--tinta:#1f1314;--verde:#566b0c;--linha:#e3d9db;--claro:#f6f1f2;--branco:#fff}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{margin:0;color-scheme:light;background:var(--branco);color:var(--tinta);font:18px/1.6 "Alegreya Sans","Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Playball,"Monotype Corsiva",cursive;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,46px)}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,4.4vw,52px)}
 p{margin:0 0 1em;max-width:66ch}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--folha);outline-offset:3px}
 .faixa{padding:clamp(44px,6vw,88px) max(5vw,18px)}
 .meio{max-width:1180px;margin-inline:auto}
-.botao{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:0 24px 24px 24px;background:var(--folha);color:var(--uva);font-weight:700;text-decoration:none}
+.botao{display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:0 28px;border-radius:12px;background:var(--folha);color:var(--tinta);font-size:21px;font-weight:700;text-decoration:none}
+.seta{width:24px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:translate .2s}a:hover .seta{translate:4px 0}
+.traco{display:block;width:76px;height:5px;background:var(--uva)}
 .botao:hover{background:#bcdc3c}
 .assina{height:auto}
 [hidden]{display:none!important}
@@ -30,116 +32,112 @@ a{color:inherit}
 <body>
 
 <style>
-.autor{background:#6e1a2c;color:#fff;padding:0 max(5vw,18px)}
-.autor .meio{display:flex;justify-content:flex-end}
+.autor{background:var(--uva);color:#fff;padding:0 max(5vw,18px)}
+.autor .meio{display:flex;justify-content:space-between;align-items:center;font-size:16px}
 .autor a{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 4px;font-size:16px;text-decoration:none}
 .autor a:hover{text-decoration:underline;text-underline-offset:3px}
 .autor svg{width:16px;height:16px;fill:currentColor}
 @media(max-width:640px){.autor a{min-height:44px}}
 </style>
-<div class="autor" id="autor"><div class="meio"><a href="#painel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="5"/><path d="M2 23c0-6 4-9 10-9s10 3 10 9z"/></svg>Área do autor</a></div></div>
+<div class="autor" id="autor"><div class="meio"><span>Por Reinaldo Selhorst</span><a href="#painel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="5"/><path d="M2 23c0-6 4-9 10-9s10 3 10 9z"/></svg>Área do autor</a></div></div>
 <style>
-.topo{background:var(--uva);color:#fff;padding:12px max(5vw,18px)}
-.topo .meio{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px}
-.marca{display:flex;align-items:center;gap:10px;min-height:44px;font:400 23px/1 Playball,cursive;text-decoration:none}
-.marca svg{width:22px;height:30px}
-.topo nav{display:flex;gap:22px}
-.topo nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
-.topo nav a:hover{color:var(--folha)}
+.topo{position:sticky;top:0;z-index:4;background:#1f1314;color:#fff;padding:0 max(5vw,18px)}
+.topo .meio{display:flex;align-items:center;justify-content:space-between;gap:8px 32px;min-height:80px}
+.topo img{width:184px}
+.menu{display:flex;gap:clamp(10px,2.6vw,36px)}
+.menu a{display:flex;align-items:center;min-height:48px;padding:0 6px;font-size:20px;font-weight:500;text-decoration:none;box-shadow:inset 0 0 0 var(--folha)}
+.menu a:hover,.menu a[aria-current]{box-shadow:inset 0 -3px 0 var(--folha)}
+@media(max-width:560px){.topo img{width:118px}.topo .meio{min-height:64px}.menu{gap:2px}.menu a{font-size:18px}}
 </style>
-<header class="topo"><div class="meio">
-  <a class="marca" href="#inicio">
-    <svg viewBox="0 0 76 109" aria-hidden="true"><path d="M54 0C60 22 75 42 75 70C75 96 63 108 41 108C29 108 21 104 14 100C4 91 0 78 1 68C4 38 55 48 54 0Z" fill="#a5c724"/><path d="M14 100C13 76 21 69 37 70C55 72 71 70 75 56C77 94 63 109 41 109C29 108 21 104 14 100Z" fill="#6b7e18"/></svg>
-    História e evolução do vinho</a>
-  <nav aria-label="Principal"><a href="#inicio">Início</a><a href="#artigos">Artigos</a><a href="#sobre">Sobre</a></nav>
-</div></header>
+<header class="topo"><div class="meio"><a href="#inicio"><img src="img/titulo-folha.webp" alt="História e evolução do vinho" width="1236" height="450"></a>
+<nav class="menu" aria-label="Principal"><a href="#inicio">Início</a><a href="#artigos">Artigos</a><a href="#sobre">Sobre</a></nav></div></header>
 
 <main id="home">
 <style>
-.capa{background:var(--uva);color:#fff;overflow:hidden}
-.capa .meio{max-width:1320px;padding-left:max(5vw,18px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;min-height:min(640px,80vh)}
-.capa .fala{align-self:center;padding:40px 0;position:relative;z-index:1}
-.capa h1 img{width:100%;max-width:490px}
-.capa .assina{width:62%;max-width:330px;margin:14px 0 22px 26%}
-.capa p{font-size:21px;line-height:1.45;max-width:490px;margin-bottom:22px}
-.capa .cena{width:112%;max-width:none;margin-left:-6%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 94%,transparent),linear-gradient(transparent,#000 12%,#000 90%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 94%,transparent),linear-gradient(transparent,#000 12%,#000 90%,transparent);mask-composite:intersect}
-@media(max-width:700px){.capa .meio{grid-template-columns:minmax(0,1fr);padding-right:18px}.capa .fala{padding:32px 0 8px}.capa .cena{width:calc(100% + 60px);margin-left:-30px}}
+.capa{position:relative;background:#1b1112;color:#fff;overflow:hidden;padding:0 max(5vw,18px);display:grid;align-items:center;min-height:clamp(520px,46vw,720px)}
+.capa>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%}
+.capa .meio{position:relative;width:100%;padding:56px 0}
+.capa h1{font-size:clamp(42px,5.6vw,76px);line-height:1.02;max-width:11.5em;margin-bottom:20px}
+.capa p{font-size:clamp(21px,2.1vw,28px);line-height:1.35;max-width:19em;margin-bottom:22px}
+.capa .a{width:clamp(210px,23vw,300px);margin:0 0 28px -6px}
+@media(max-width:760px){.capa{padding-bottom:0;min-height:0}.capa .meio{padding:44px 0 0}.capa>img{position:relative;grid-row:2;width:calc(100% + 36px);max-width:none;margin:-34px -18px 0;height:340px;object-position:93% 50%;-webkit-mask:linear-gradient(transparent,#000 90px);mask:linear-gradient(transparent,#000 90px)}}
 </style>
-<section class="capa" id="inicio"><div class="meio">
-  <div class="fala">
-    <h1><img src="img/titulo.webp" alt="História e evolução do vinho" width="1200" height="450"></h1>
-    <img class="assina" src="img/assinatura.webp" alt="Reinaldo Selhorst" width="1000" height="232">
-    <p>A história do vinho contada aos poucos: as uvas, as regiões e o que torna cada garrafa diferente.</p>
-    <a class="botao" id="novo" href="#teroldego">Ler o último artigo</a>
-  </div>
-  <img class="cena" src="img/taca.jpg" alt="Taça inclinada com vinho tinto em movimento" width="1093" height="1020">
-</div></section>
+<section class="capa" id="inicio">
+  <img src="img/abertura.jpg" alt="Taça de vinho tinto em movimento, com barris de madeira ao fundo" width="1920" height="900">
+  <div class="meio"><h1>História e <br>evolução do vinho</h1>
+  <p>Uma jornada pelos caminhos do vinho, da antiguidade aos dias de hoje.</p>
+  <img class="a" src="img/assinatura.webp" alt="Reinaldo Selhorst" width="1000" height="232">
+  <a class="botao" href="#artigos">Explorar artigos <svg class="seta" viewBox="0 0 24 16" aria-hidden="true"><path d="M1 8h21M16 2l6 6-6 6"/></svg></a></div>
+</section>
 
 <style>
 .tema{color:var(--musgo);font-weight:700;margin-bottom:6px}
-.nota{font-size:16px;color:#6a5b5e;margin:8px 0 0}
-.cab{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
-.setas{display:flex;gap:10px}
-.setas button{width:52px;height:52px;border:0;border-radius:50%;background:var(--uva);color:#fff;cursor:pointer;display:grid;place-items:center}
-.setas button:disabled{background:#ddd6d7;color:#8b7f81;cursor:default}
-.setas svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.trilho{list-style:none;margin:28px 0 0;padding:4px 4px 16px;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:var(--folha) #eee}
-.trilho li{flex:0 0 min(82%,360px);scroll-snap-align:start}
-.trilho li>*{display:block;height:100%;text-decoration:none}
-.foto{height:250px;border-radius:0 80px 0 0;background:var(--uva);overflow:hidden;display:grid;place-items:center}
+.nota{font-size:16px;color:#6a5b5e;margin:26px 0 0}
+#artigos .traco{margin:16px 0 20px}
+#artigos .intro{font-size:20px;color:#54474a;max-width:34em;margin-bottom:34px}
+.roda{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;gap:clamp(14px,2.4vw,32px);align-items:center}
+.roda.um{grid-template-columns:minmax(0,1fr)}.roda.um button{display:none}
+.roda button{width:52px;height:52px;border:2px solid var(--tinta);border-radius:50%;background:#fff;color:var(--tinta);cursor:pointer;display:grid;place-items:center;padding:0}
+.roda button:hover{background:var(--tinta);color:#fff}
+.roda button:disabled{border-color:#d9d0d2;color:#b9adaf;background:#fff;cursor:default}
+.roda button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.trilho{list-style:none;margin:0;padding:0;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.trilho li{flex:0 0 100%;scroll-snap-align:start}
+.trilho li>*{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(24px,3.6vw,52px);align-items:center;text-decoration:none}
+.foto{aspect-ratio:8/5;border-radius:32px;background:#eef3d9;overflow:hidden;display:grid;place-items:center}
 .foto img{width:100%;height:100%;object-fit:cover}
-.foto svg{height:104px}
-.trilho time,.trilho .dia{display:block;margin:16px 0 4px;font-size:16px;color:#6a5b5e}
-.trilho h3{font-size:31px;margin-bottom:8px}
-.trilho a:hover h3{color:var(--musgo)}
-.trilho p{margin:0;font-size:18px;line-height:1.5}
+.foto svg{height:132px}
+.trilho time{display:block;margin-bottom:8px;font-size:17px;color:#6a5b5e}
+.trilho h3{font-size:clamp(30px,3.6vw,44px);margin-bottom:14px;overflow-wrap:anywhere}
+.trilho p{margin:0 0 16px;font-size:20px;line-height:1.5}
+.ler{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-size:21px;font-weight:700;color:var(--verde)}
+@media(max-width:760px){.roda{grid-template-columns:52px 52px;justify-content:center}.trilho{grid-column:1/-1;grid-row:1;width:100%}.roda{grid-template-columns:1fr 1fr}.roda #ante{justify-self:end}.trilho li>*{grid-template-columns:minmax(0,1fr);gap:20px}.foto{border-radius:24px}}
 </style>
 <section class="faixa" id="artigos"><div class="meio">
-  <div class="cab"><h2>Artigos</h2>
-    <div class="setas">
-      <button type="button" id="ante" aria-label="Artigos mais novos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <button type="button" id="prox" aria-label="Artigos mais antigos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-    </div></div>
+  <h2>Artigos</h2><span class="traco"></span>
+  <p class="intro">Os artigos mais recentes sobre uvas, regiões, história e tudo o que envolve o mundo do vinho.</p>
+  <div class="roda" id="roda"><button type="button" id="ante" aria-label="Artigos mais novos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
   <ul class="trilho" id="trilho" tabindex="0" aria-label="Artigos, do mais novo ao mais antigo">
-    <li><a href="#teroldego"><span class="foto"><img src="img/uvas.jpg" alt=""></span><time datetime="2026-12-29">29 de dezembro de 2026</time><h3>Uva Teroldego</h3><p>Uma uva italiana de cor intensa que saiu das montanhas do Trento e encontrou casa nova no Sul do Brasil.</p></a></li>
+    <li><a href="#teroldego"><span class="foto"><img src="img/uvas.jpg" alt=""></span><div><time datetime="2026-12-29">29 de dezembro de 2026</time><h3>Uva Teroldego</h3><p>Uma uva italiana de cor intensa que saiu das montanhas do Trento e encontrou casa nova no Sul do Brasil.</p><span class="ler">Ler artigo <svg class="seta" viewBox="0 0 24 16" aria-hidden="true"><path d="M1 8h21M16 2l6 6-6 6"/></svg></span></div></a></li>
   </ul>
+  <button type="button" id="prox" aria-label="Artigos mais antigos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
   <p class="nota" id="avisoex" hidden>Os cartões marcados como exemplo só mostram o carrossel. Eles somem quando o primeiro artigo for publicado pelo painel.</p>
 </div></section>
 
 <style>
-.proposito{background:var(--folha);color:var(--uva)}
-.proposito .meio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px clamp(24px,5vw,72px);align-items:center}
-.proposito img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:0 110px 0 0}
-.proposito p{font-size:21px}.proposito p:last-child{margin:0}
-@media(max-width:700px){.proposito .meio{grid-template-columns:minmax(0,1fr)}}
+.proposito{background:var(--folha);color:var(--tinta)}
+.proposito .meio{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(32px,4.6vw,60px);align-items:center}
+.proposito .f{border:2px solid var(--uva);border-radius:38px;padding:12px}
+.proposito .f img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:26px}
+.proposito h2{margin:0 0 14px}.proposito .a{width:min(330px,80%);margin:0 0 22px -6px}
+.proposito p{font-size:clamp(20px,1.9vw,24px);line-height:1.45;max-width:24em;margin:0}
+@media(max-width:760px){.proposito .meio{grid-template-columns:minmax(0,1fr)}.proposito .f{border-radius:30px;padding:9px}.proposito .f img{border-radius:21px}}
 </style>
-<section class="faixa proposito" id="sobre" aria-label="Sobre este site"><div class="meio">
-  <img src="img/vinhedo.jpg" alt="Vinhedo com cachos amadurecendo ao pôr do sol" width="1023" height="680">
-  <div><p>Este é um espaço para quem gosta de vinho e tem curiosidade de saber o que existe por trás de cada taça: de onde vem a uva, como ela chegou até aqui e que sabores costuma trazer.</p>
-  <p>Os artigos são escritos por Reinaldo Selhorst, por gosto pelo assunto, em linguagem simples. Não é preciso entender de vinho para acompanhar.</p></div>
+<section class="faixa proposito" id="sobre"><div class="meio">
+  <div class="f"><img src="img/toscana.jpg" alt="Vinhedos em uma colina, com casa de pedra e ciprestes no alto" width="1120" height="700"></div>
+  <div><h2>Sobre o autor</h2><img class="a" src="img/assinatura-escuro.webp" alt="Reinaldo Selhorst" width="1000" height="232"><p>Escrevo sobre o vinho, suas histórias, origens e caminhos, com o propósito de aproximar o leitor desse universo fascinante.</p></div>
 </div></section>
 
 </main>
 
 <main id="post" hidden>
 <style>
-.abre{background:var(--uva);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
-.abre div{padding:clamp(28px,5vw,72px) clamp(20px,4vw,64px) clamp(28px,5vw,72px) max(5vw,18px,calc((100vw - 1180px)/2));align-self:center}
-.abre h1{font-size:clamp(44px,6.4vw,80px);margin-bottom:18px}
-.abre .tema{color:var(--folha)}
-.abre p{font-size:20px}
-.abre img{width:100%;height:100%;max-height:600px;object-fit:cover;border-radius:0 0 0 min(20vw,200px)}
-.texto{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);gap:clamp(28px,5vw,80px);align-items:start}
-.texto p{font-size:20px}
-.texto h2{margin:44px 0 14px}.texto h2:first-child{margin-top:0}
-.texto figure{margin:36px 0 0}.texto figure img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 30%;border-radius:0 90px 0 0}
+.abre{max-width:1180px;box-sizing:content-box;margin-inline:auto;padding:clamp(36px,5vw,64px) max(5vw,18px) 0}
+.abre h1{font-size:clamp(42px,6vw,72px);margin:0 0 16px;max-width:900px}
+.abre p{font-size:22px;max-width:46ch}
+.abre .tema{font-size:18px;margin-bottom:10px}
+.abre img{width:100%;max-width:1180px;margin:clamp(24px,4vw,40px) auto 0;aspect-ratio:2/1;object-fit:cover;border-radius:32px}
+.texto{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,300px);gap:clamp(28px,5vw,80px);align-items:start;max-width:1180px}
+.texto p{font-size:21px;line-height:1.65}
+.texto h2{margin:44px 0 12px;font-size:clamp(25px,2.8vw,31px)}.texto h2:first-child{margin-top:0}
+.texto figure{margin:36px 0 0}.texto figure img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px}
 .texto figcaption{font-size:15px;color:#6a5b5e;margin-top:8px}
-.ficha{background:#f0f5d8;padding:26px 26px 14px;border-radius:0 48px 0 0}
-.ficha h2{font-size:30px;margin:0 0 10px}
-.ficha dl{margin:0}.ficha dt{font-weight:700;color:var(--musgo);font-size:16px}.ficha dd{margin:0 0 12px;line-height:1.4}
-.volta{display:inline-flex;align-items:center;min-height:44px;margin-top:28px;font-weight:700}
-@media(max-width:760px){.texto{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.abre{grid-template-columns:minmax(0,1fr)}.abre img{order:-1;height:42vh;border-radius:0 0 0 100px}}
+.ficha{background:#f1f6dd;border-radius:0 48px 0 0;padding:12px 24px 14px}
+.texto .ficha h2:first-child{font-size:24px;margin:18px 0 6px}
+.ficha dl{margin:0}.ficha dt{font-size:16px;color:#6a5b5e;border-top:1px solid #cddb9b;padding-top:10px}.ficha dd{margin:0 0 10px;line-height:1.4;font-weight:500}
+.volta{display:inline-flex;align-items:center;min-height:44px;margin-top:28px;font-weight:700;color:var(--uva)}
+@media(max-width:760px){.texto{grid-template-columns:minmax(0,1fr)}.abre img{aspect-ratio:4/3}}
 </style>
 <article>
   <header class="abre">
@@ -186,16 +184,16 @@ a{color:inherit}
 
 <main id="painel" hidden>
 <style>
-#painel{background:#f0f5d8;min-height:70vh;font-size:20px}
+#painel{background:var(--claro);min-height:70vh;font-size:20px}
 #painel .meio{max-width:760px}
 #painel h1{font-size:clamp(38px,6vw,52px);margin-bottom:10px;outline:0}
 #painel h2{font-size:32px;margin:44px 0 10px}
-.grande{width:100%;min-height:68px;border:0;border-radius:0 34px 34px 34px;background:var(--uva);color:#fff;font:700 23px/1.2 "Alegreya Sans",sans-serif;cursor:pointer;padding:12px 24px;margin-top:14px}
+.grande{width:100%;min-height:68px;border:0;border-radius:6px;background:var(--uva);color:#fff;font:700 23px/1.2 "Alegreya Sans",sans-serif;cursor:pointer;padding:12px 24px;margin-top:14px}
 .grande.claro{background:#fff;color:var(--uva);box-shadow:inset 0 0 0 2px var(--uva)}
 .grande.verm{background:#a3172f}
 .grande:disabled{opacity:.55;cursor:default}
 .lista{list-style:none;margin:0;padding:0}
-.lista li{background:#fff;padding:18px 20px;margin-top:12px;border-radius:0 28px 0 0}
+.lista li{background:#fff;padding:18px 20px;margin-top:12px;border-radius:6px}
 .lista strong{display:block;font-size:23px;line-height:1.25;overflow-wrap:anywhere}
 .lista div{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .lista button,.lista a{min-height:52px;padding:0 22px;display:inline-flex;align-items:center;border:2px solid var(--uva);border-radius:26px;background:#fff;color:var(--uva);font:700 19px "Alegreya Sans",sans-serif;text-decoration:none;cursor:pointer}
@@ -212,12 +210,12 @@ a{color:inherit}
 .temas input:focus-visible+span,#arq:focus-visible+label{outline:4px solid var(--musgo);outline-offset:3px}
 #arq{position:absolute;opacity:0;width:1px;height:1px}
 #painel label.grande{display:flex;align-items:center;justify-content:center;margin-top:0}
-#previa{width:100%;max-height:360px;object-fit:cover;border-radius:0 60px 0 0;margin-bottom:12px}
+#previa{width:100%;max-height:360px;object-fit:cover;border-radius:6px;margin-bottom:12px}
 #msg{font-weight:700;margin:18px 0 0}
 #msg.erro{background:#fff;border:2px solid #a3172f;color:#8a1026;padding:14px 18px;border-radius:10px}
 </style>
 <div class="faixa"><div class="meio">
-  <p style="background:#fff;padding:14px 18px;border-radius:0 24px 0 0;margin:0 0 28px"><strong>Versão de teste.</strong> Pode escrever, publicar e apagar à vontade. O que você fizer aqui aparece só neste aparelho.</p>
+  <p style="background:#fff;padding:14px 18px;border-radius:12px;margin:0 0 28px"><strong>Versão de teste.</strong> Pode escrever, publicar e apagar à vontade. O que você fizer aqui aparece só neste aparelho.</p>
   <section id="t-espera"><h1>Área do autor</h1><p id="espera">Abrindo o painel…</p></section>
 
   <section id="t-inicio" hidden><h1 tabindex="-1">Olá, Reinaldo</h1>
@@ -252,7 +250,7 @@ a{color:inherit}
 </main>
 
 <style>
-.pe{background:var(--uva);color:#fff;padding:26px max(5vw,18px);font-size:16px}
+.pe{background:#1f1314;color:#fff;padding:26px max(5vw,18px);font-size:16px}
 .pe .meio{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px}
 .pe p{margin:0}
 </style>
@@ -265,11 +263,12 @@ a{color:inherit}
   const FIXO = { id: 'teroldego', fixo: true, titulo: 'Uva Teroldego', data: '2026-12-29', img: 'img/uvas.jpg',
     resumo: 'Uma uva italiana de cor intensa que saiu das montanhas do Trento e encontrou casa nova no Sul do Brasil.' };
   const EXEMPLOS = [
-    { titulo: 'O que é terroir?', data: '2026-12-22', resumo: 'Solo, clima e gente: por que a mesma uva muda de um lugar para outro.' },
-    { titulo: 'Do Trento ao Sul do Brasil', data: '2026-12-15', resumo: 'As uvas que fazem parte da história da imigração italiana.' },
-    { titulo: 'Como ler um rótulo', data: '2026-12-08', resumo: 'Safra, região e uva: o que cada informação diz sobre a garrafa.' },
+    { titulo: 'O que é terroir?', data: '2026-12-22', img: 'img/colina.jpg', resumo: 'Solo, clima e gente: por que a mesma uva muda de um lugar para outro.' },
+    { titulo: 'Do Trento ao Sul do Brasil', data: '2026-12-15', img: 'img/cacho.jpg', resumo: 'As uvas que fazem parte da história da imigração italiana.' },
+    { titulo: 'Como ler um rótulo', data: '2026-12-08', img: 'img/taca.jpg', resumo: 'Safra, região e uva: o que cada informação diz sobre a garrafa.' },
   ];
-  const GOTA = '<svg viewBox="0 0 76 109" aria-hidden="true"><path d="M54 0C60 22 75 42 75 70C75 96 63 108 41 108C29 108 21 104 14 100C4 91 0 78 1 68C4 38 55 48 54 0Z" fill="#a5c724"/><path d="M14 100C13 76 21 69 37 70C55 72 71 70 75 56C77 94 63 109 41 109C29 108 21 104 14 100Z" fill="#6b7e18"/></svg>';
+  const SETA = '<svg class="seta" viewBox="0 0 24 16" aria-hidden="true"><path d="M1 8h21M16 2l6 6-6 6"/></svg>';
+  const GOTA = '<svg viewBox="-74 -46 148 146" aria-hidden="true"><path d="M4.6 -23.4L9.6 -39.5L9.5 -41.0L8.3 -42.4L7.3 -42.7L6.0 -42.5L5.1 -41.9L4.4 -40.8L-0.6 -24.6L-2.7 -10.4L-2.7 -7.7L-5.0 -19.4L-5.8 -19.8L-7.1 -19.0L-7.8 -19.4L-12.0 -34.0L-13.0 -34.2L-14.6 -32.4L-15.5 -32.5L-21.1 -43.4L-22.2 -43.3L-24.5 -39.6L-25.2 -39.4L-33.1 -45.5L-33.8 -45.1L-37.4 -39.2L-47.8 -39.8L-52.2 -32.6L-68.7 -25.4L-68.9 -24.4L-61.0 -8.6L-62.3 -0.3L-57.7 3.1L-57.5 3.6L-57.9 4.3L-65.5 6.5L-66.1 7.1L-62.8 14.9L-71.3 24.2L-67.6 32.8L-73.0 52.4L-72.8 53.0L-72.2 53.3L-52.1 54.2L-45.0 60.4L-34.1 55.3L-33.3 55.3L-31.0 57.7L-32.8 66.7L-32.7 67.4L-23.7 69.3L-21.1 80.8L-12.0 82.7L-0.7 98.0L-0.0 98.4L0.7 98.0L12.0 82.7L21.1 80.8L23.7 69.3L32.7 67.4L32.8 66.7L31.0 57.7L33.3 55.3L34.1 55.3L45.0 60.4L52.1 54.2L72.2 53.3L73.0 52.4L67.6 32.8L71.3 24.2L62.8 14.9L66.1 7.1L65.5 6.5L57.9 4.3L57.5 3.6L57.7 3.1L62.3 -0.3L61.0 -8.6L68.9 -24.4L68.9 -25.1L52.2 -32.6L47.8 -39.8L37.4 -39.2L33.8 -45.1L33.2 -45.5L25.2 -39.4L24.5 -39.6L22.2 -43.3L21.1 -43.4L15.5 -32.5L14.6 -32.4L13.0 -34.2L12.0 -34.0L7.8 -19.5L7.2 -19.0L6.5 -19.3L2.9 -5.3L37.8 -15.8L47.3 -30.5L47.9 -30.1L41.1 -16.7L59.0 -22.1L59.4 -21.0L40.7 -14.2L56.0 -7.8L55.8 -7.0L37.7 -12.7L37.9 -13.2L4.7 -1.2L27.4 16.8L55.9 15.6L56.0 16.4L30.2 19.0L41.5 28.0L63.5 27.3L63.5 28.1L44.3 30.2L63.0 45.0L62.3 46.0L42.1 31.4L46.4 51.8L45.6 51.9L39.1 29.6L39.6 29.5L26.8 20.3L32.9 48.1L32.1 48.3L23.8 18.5L24.2 18.4L2.2 2.4L1.6 33.8L22.1 59.5L21.4 60.0L1.5 37.5L1.2 53.9L16.6 73.7L16.0 74.2L1.1 57.7L0.6 84.6L-0.6 84.6L-1.1 57.7L-16.0 74.2L-16.6 73.7L-1.2 53.9L-1.5 37.5L-21.4 60.0L-22.1 59.5L-1.6 33.8L-2.2 2.4L-24.2 18.4L-23.8 18.5L-32.1 48.3L-32.9 48.1L-26.8 20.3L-39.6 29.5L-39.1 29.6L-45.6 51.9L-46.4 51.8L-42.1 31.4L-62.3 46.0L-63.0 45.0L-44.3 30.2L-63.5 28.1L-63.5 27.3L-41.5 28.0L-30.2 19.0L-56.0 16.4L-55.9 15.6L-27.4 16.8L-4.7 -1.2L-37.9 -13.2L-37.7 -12.7L-55.8 -7.0L-56.0 -7.8L-40.7 -14.2L-59.4 -21.0L-59.0 -22.1L-41.1 -16.7L-47.9 -30.1L-47.3 -30.5L-37.8 -15.8L-2.7 -5.2L-2.6 0.8L-1.7 2.1L0.0 2.7L1.7 2.1L2.6 0.5L2.7 -9.8Z" fill="#a5c724"/><path d="M9.6 -39.2L9.5 -41.0L8.3 -42.4L6.5 -42.7L4.9 -41.7L0.0 -26.7L0.0 2.7L1.7 2.1L2.6 0.5L2.7 -9.8L4.6 -23.4ZM0.0 98.4L0.7 98.0L12.0 82.7L21.1 80.8L23.7 69.3L32.7 67.4L32.8 66.7L31.0 57.7L33.3 55.3L34.1 55.3L45.0 60.4L52.1 54.2L72.2 53.3L73.0 52.6L67.6 32.8L71.3 24.2L62.8 14.9L66.1 7.1L65.5 6.5L57.9 4.3L57.5 3.6L57.7 3.1L62.3 -0.3L61.0 -8.6L68.9 -24.4L68.9 -25.1L52.2 -32.6L47.8 -39.8L37.4 -39.2L33.3 -45.5L32.5 -45.3L25.2 -39.4L24.5 -39.6L22.2 -43.3L21.1 -43.4L15.5 -32.5L14.6 -32.4L13.0 -34.2L12.0 -34.0L7.8 -19.5L7.2 -19.0L6.5 -19.3L2.9 -5.3L37.8 -15.8L47.3 -30.5L47.9 -30.1L41.1 -16.7L59.0 -22.1L59.4 -21.0L40.7 -14.2L56.0 -7.8L55.8 -7.0L37.7 -12.7L37.9 -13.2L4.7 -1.2L27.4 16.8L55.9 15.6L56.0 16.4L30.2 19.0L41.5 28.0L63.5 27.3L63.5 28.1L44.3 30.2L63.0 45.0L62.3 46.0L42.1 31.4L46.4 51.8L45.6 51.9L39.1 29.6L39.6 29.5L26.8 20.3L32.9 48.1L32.1 48.3L23.8 18.5L24.2 18.4L2.2 2.4L1.6 33.8L22.1 59.5L21.4 60.0L1.5 37.5L1.2 53.9L16.6 73.7L16.0 74.2L1.1 57.7L0.6 84.6L0.0 84.6Z" fill="#86a51c"/></svg>';
   const el = (t, txt, cls) => { const e = document.createElement(t); if (txt != null) e.textContent = txt; if (cls) e.className = cls; return e; };
   const str = (v) => (typeof v === 'string' ? v : '');
   const dia = (d) => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(str(d)); return m ? new Date(+m[1], m[2] - 1, +m[3]).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }) : ''; };
@@ -316,15 +315,17 @@ a{color:inherit}
     const cartao = (p, ex) => {
       const li = el('li'), a = el(ex ? 'div' : 'a'), f = el('span', null, 'foto');
       if (!ex) a.href = p.fixo ? '#teroldego' : '#p-' + p.id;
-      const src = p.fixo ? p.img : foto(p.foto);
+      const src = p.fixo || ex ? p.img : foto(p.foto);
       if (src) { const i = el('img'); i.alt = ''; i.src = src; f.append(i); } else f.innerHTML = GOTA;
       const t = el('time', dia(p.data) + (ex ? ' (exemplo)' : '')); t.dateTime = p.data;
-      a.append(f, t, el('h3', p.titulo), el('p', p.resumo || resumo(p.texto)));
+      const d = el('div'); d.append(t, el('h3', p.titulo), el('p', p.resumo || resumo(p.texto)));
+      if (!ex) { const l = el('span', 'Ler artigo', 'ler'); l.insertAdjacentHTML('beforeend', SETA); d.append(l); }
+      a.append(f, d);
       li.append(a); return li;
     };
     trilho.replaceChildren(...itens.map((p) => cartao(p)), ...exemplos.map((p) => cartao(p, true)));
     $('avisoex').hidden = !exemplos.length;
-    $('novo').href = itens[0].fixo ? '#teroldego' : '#p-' + itens[0].id;
+    $('roda').classList.toggle('um', itens.length + exemplos.length < 2);
     setas();
   };
 
@@ -343,8 +344,15 @@ a{color:inherit}
   };
 
   /* ---------- navegação ---------- */
+  const marca = () => {
+    const y = (id) => $(id).getBoundingClientRect().top < innerHeight * .4;
+    const fim = scrollY > 0 && innerHeight + scrollY > document.documentElement.scrollHeight - 4;
+    const s = !$('home').hidden ? (fim || y('sobre') ? '#sobre' : y('artigos') ? '#artigos' : '#inicio') : $('painel').hidden ? '#artigos' : '';
+    for (const a of document.querySelectorAll('.menu a')) a.getAttribute('href') === s ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+  };
+  addEventListener('scroll', marca, { passive: true });
   const rota = (inicial) => {
-    $('autor').hidden = /^#(painel|previa)$/.test(location.hash);
+    $('autor').hidden = /^#(painel|previa)$/.test(location.hash); setTimeout(marca, 60);
     const h = location.hash.slice(1), din = h.startsWith('p-') || h === 'previa';
     const v = h === 'teroldego' ? 'post' : din ? 'din' : h === 'painel' ? 'painel' : 'home';
     for (const m of ['home', 'post', 'din', 'painel']) $(m).hidden = m !== v;
