@@ -26,6 +26,7 @@ a{color:inherit}
 .botao:hover{background:#bcdc3c}
 .assina{height:auto}
 [hidden]{display:none!important}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -200,17 +201,56 @@ a{color:inherit}
 #painel label.grande{display:flex;align-items:center;justify-content:center;margin-top:0}
 #previa{width:100%;max-height:360px;object-fit:cover;border-radius:6px;margin-bottom:12px}
 #msg{font-weight:700;margin:18px 0 0}
+.entrando .topo,.entrando .pe,.entrando #painel .meio>p{display:none}
+.entrando #painel{min-height:100vh;display:grid;align-items:center}.entrando #painel .faixa{padding-block:36px}
+#t-login{max-width:420px;margin:auto}
+#t-login .marca{display:block;width:250px;margin:0 auto 26px}
+.caixa{background:#fff;border:1px solid #ddd2d5;border-radius:8px;padding:28px 26px 26px;box-shadow:0 2px 6px rgb(31 19 20/.06)}
+.caixa label.t{display:block;font-weight:500;margin-bottom:6px}
+.caixa .c{position:relative;margin-bottom:20px}
+.caixa .c input{width:100%;height:56px;border:1.5px solid #8f7f83;border-radius:6px;background:#fff;color:var(--tinta);font:21px "Alegreya Sans",sans-serif;padding:0 14px}
+.caixa .c input:focus{outline:0;border-color:var(--uva);box-shadow:0 0 0 2px var(--uva)}
+.caixa #l-senha{padding-right:58px}
+.caixa .olho{position:absolute;right:4px;bottom:4px;width:48px;height:48px;border:0;border-radius:6px;background:none;color:var(--uva);cursor:pointer;display:grid;place-items:center}
+.caixa .olho svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.caixa .olho[aria-pressed=false] .risco{display:none}
+.caixa .fim{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.caixa .lembra{display:flex;align-items:center;gap:10px;min-height:48px;cursor:pointer}
+.caixa .lembra input{width:24px;height:24px;margin:0;accent-color:var(--uva)}
+.caixa .entrar{min-height:54px;padding:0 32px;border:0;border-radius:6px;background:var(--uva);color:#fff;font:700 21px "Alegreya Sans",sans-serif;cursor:pointer}
+.caixa .entrar:hover{background:var(--musgo)}
+#l-erro{border-left:5px solid #b3261e}
+#l-msg{border-left:5px solid var(--folha)}
+#l-msg,#l-erro{background:#fff;padding:12px 16px;margin:0 0 18px;font-size:19px;line-height:1.4}
+#t-login .elos{margin:14px 0 0;padding:0 6px;display:grid;justify-items:start}
+#t-login .elos>*{display:inline-flex;align-items:center;min-height:44px;border:0;background:none;padding:0;font:19px "Alegreya Sans",sans-serif;color:var(--tinta);text-decoration:none;cursor:pointer}
+#t-login .elos>*:hover{color:var(--uva);text-decoration:underline}
+.sair{margin-top:44px;min-height:48px;border:0;background:none;padding:0;font:700 19px "Alegreya Sans",sans-serif;color:var(--uva);text-decoration:underline;cursor:pointer}
+@media(max-width:400px){.caixa .fim .entrar{width:100%}}
 #msg.erro{background:#fff;border:2px solid #a3172f;color:#8a1026;padding:14px 18px;border-radius:10px}
 </style>
 <div class="faixa"><div class="meio">
   <p style="background:#fff;padding:14px 18px;border-radius:12px;margin:0 0 28px"><strong>Versão de teste.</strong> Pode escrever, publicar e apagar à vontade. O que você fizer aqui aparece só neste aparelho.</p>
   <section id="t-espera"><h1>Área do autor</h1><p id="espera">Abrindo o painel…</p></section>
 
+  <section id="t-login" hidden><h1 class="oculto" tabindex="-1">Entrar na área do autor</h1>
+    <img class="marca" src="img/titulo-folha-escuro.webp" alt="História e evolução do vinho" width="1236" height="450">
+    <p id="l-msg" role="status"><strong>Versão de teste.</strong> Para entrar, use:<br>E-mail: <strong>reinaldo@teste.com</strong><br>Senha: <strong>vinho123</strong></p>
+    <p id="l-erro" role="alert" hidden></p>
+    <form class="caixa" id="l-form" novalidate>
+      <div class="c"><label class="t" for="l-email">E-mail</label><input type="email" id="l-email" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
+      <div class="c"><label class="t" for="l-senha">Senha</label><input type="password" id="l-senha" autocomplete="off">
+        <button class="olho" type="button" id="l-olho" aria-label="Mostrar a senha" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="risco" d="M4 3l16 18"/></svg></button></div>
+      <div class="fim"><label class="lembra"><input type="checkbox" id="l-lembra">Lembrar-me</label><button class="entrar" type="submit">Entrar</button></div>
+    </form>
+    <div class="elos"><button type="button" id="l-esqueci">Esqueceu a senha?</button><a href="#inicio">← Voltar para o site</a></div></section>
+
   <section id="t-inicio" hidden><h1 tabindex="-1">Olá, Reinaldo</h1>
     <p id="ola">O que você quer fazer hoje?</p>
     <button class="grande" type="button" id="b-novo">Escrever um artigo novo</button>
     <h2>Seus artigos</h2><p class="nota" id="vazio" style="font-size:19px">Você ainda não publicou nenhum artigo por aqui.</p>
-    <ul class="lista" id="lista"></ul></section>
+    <ul class="lista" id="lista"></ul>
+    <button class="sair" type="button" id="b-sairconta">Sair</button></section>
 
   <section id="t-form" hidden><h1 tabindex="-1" id="f-h">Artigo novo</h1><p>Preencha, confira e toque em Publicar.</p>
     <form id="f" novalidate>
@@ -339,12 +379,13 @@ a{color:inherit}
     for (const a of document.querySelectorAll('.menu a')) a.getAttribute('href') === s ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
   };
   addEventListener('scroll', marca, { passive: true });
+  const marcaLogin = () => document.body.classList.toggle('entrando', tela === 'login' && !$('painel').hidden);
   const rota = (inicial) => {
     $('autor').hidden = /^#(painel|previa)$/.test(location.hash); setTimeout(marca, 60);
     const h = location.hash.slice(1), din = h.startsWith('p-') || h === 'previa';
     const v = h === 'teroldego' ? 'post' : din ? 'din' : h === 'painel' ? 'painel' : 'home';
     for (const m of ['home', 'post', 'din', 'painel']) $(m).hidden = m !== v;
-    vendoPrevia = h === 'previa';
+    marcaLogin(); vendoPrevia = h === 'previa';
     if (h === 'previa') mostraArtigo({ ...lerForm(), data: editando ? editando.data : hoje() }, urlBlob || foto(fotoAtual), true);
     else if (din) {
       const p = posts.find((x) => 'p-' + x.id === h);
@@ -364,9 +405,28 @@ a{color:inherit}
   addEventListener('hashchange', () => rota(false));
 
   /* ---------- painel ---------- */
+  /* Tela de entrada. Só demonstra o processo: não protege nada. A conferência de verdade será feita no servidor. */
+  const LEMBRA = 'vinho-entrou';
+  let entrou = false; try { entrou = !!(localStorage.getItem(LEMBRA) || sessionStorage.getItem(LEMBRA)); } catch {}
+  const erroLogin = (t) => { $('l-erro').textContent = t; $('l-erro').hidden = !t; };
+  $('l-olho').onclick = () => {
+    const v = $('l-senha').type === 'password'; $('l-senha').type = v ? 'text' : 'password';
+    $('l-olho').setAttribute('aria-pressed', v); $('l-olho').setAttribute('aria-label', v ? 'Esconder a senha' : 'Mostrar a senha');
+  };
+  $('l-esqueci').onclick = () => { erroLogin('No teste, a senha é vinho123. No site final, quem cuida do site cria uma senha nova para você.'); };
+  $('l-form').onsubmit = (e) => {
+    e.preventDefault(); const m = $('l-email').value.trim().toLowerCase(), s = $('l-senha').value.trim();
+    if (!m || !s) { erroLogin('Preencha o e-mail e a senha.'); $(m ? 'l-senha' : 'l-email').focus(); return; }
+    if (m !== 'reinaldo@teste.com' || s !== 'vinho123') { erroLogin('O e-mail ou a senha não conferem. Tente de novo.'); return; }
+    erroLogin(''); entrou = true; $('l-senha').value = '';
+    try { ($('l-lembra').checked ? localStorage : sessionStorage).setItem(LEMBRA, '1'); } catch {}
+    passa();
+  };
+  $('b-sairconta').onclick = () => { entrou = false; try { localStorage.removeItem(LEMBRA); sessionStorage.removeItem(LEMBRA); } catch {} abre('login'); };
   const abre = (t) => {
     tela = t;
-    for (const x of ['espera', 'inicio', 'form', 'ok', 'apagar']) $('t-' + x).hidden = x !== t;
+    for (const x of ['espera', 'login', 'inicio', 'form', 'ok', 'apagar']) $('t-' + x).hidden = x !== t;
+    marcaLogin();
     if (!$('painel').hidden) { scrollTo({ top: 0, behavior: 'instant' }); $('t-' + t).querySelector('h1').focus({ preventScroll: true }); }
   };
   $('temas').append(...TEMAS.map((t, i) => {
@@ -472,7 +532,11 @@ a{color:inherit}
     if (tela !== 'espera') return;
     if (podeEditar === false) $('espera').textContent = 'Este espaço é só para o autor do site. Entre com a conta do autor para escrever.';
     else if (falhou) $('espera').textContent = 'Não consegui abrir o painel agora. Confira a internet e abra a página de novo, com a conta do autor.';
-    else if (carregou && podeEditar) {
+    else if (carregou && podeEditar) passa();
+  };
+  const passa = () => {
+    if (!entrou) abre('login');
+    else {
       if (hot && hot.form) { preenche(hot.form, hot.form.id ? posts.find((p) => p.id === hot.form.id) || null : null); hot = null; } else inicio();
     }
   };
